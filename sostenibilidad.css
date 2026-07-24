@@ -1,0 +1,120 @@
+ :root {
+     --md-sys-color-primary: #1e3a8a;
+     --md-sys-color-primary-container: #dbeafe;
+     --md-sys-color-on-primary-container: #1e40af;
+     --md-sys-color-surface: #ffffff;
+     --md-sys-color-surface-variant: #f1f5f9;
+     --md-sys-color-on-surface: #0f172a;
+     --md-sys-color-on-surface-variant: #475569;
+     --md-sys-color-outline: #cbd5e1;
+     --md-sys-color-success: #15803d;
+     --md-sys-color-success-container: #dcfce7;
+ }
+
+ body {
+     font-family: 'Roboto', sans-serif;
+     background-color: #f8fafc;
+     color: var(--md-sys-color-on-surface);
+     margin: 0;
+     padding: 0;
+     display: flex;
+     flex-direction: column;
+     min-height: 100vh;
+ }
+
+ .md-elevation-1 {
+     box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.12), 0px 1px 1px 0px rgba(0, 0, 0, 0.14);
+ }
+
+ .md-elevation-2 {
+     box-shadow: 0px 3px 5px -1px rgba(0, 0, 0, 0.1), 0px 5px 8px 0px rgba(0, 0, 0, 0.07);
+ }
+
+ .md-elevation-3 {
+     box-shadow: 0px 5px 5px -3px rgba(0, 0, 0, 0.12), 0px 8px 10px 1px rgba(0, 0, 0, 0.08);
+     transition: box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+ }
+
+ .md-elevation-3:hover {
+     box-shadow: 0px 8px 10px -5px rgba(0, 0, 0, 0.15), 0px 16px 24px 2px rgba(0, 0, 0, 0.1);
+ }
+
+ .top-app-bar {
+     background-color: #0f172a;
+     color: #ffffff;
+     padding: 0.75rem 1.5rem;
+     position: sticky;
+     top: 0;
+     z-index: 1000;
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+ }
+
+ .nav-links {
+     display: flex;
+     gap: 0.5rem;
+ }
+
+ .nav-link {
+     color: #94a3b8;
+     text-decoration: none;
+     padding: 0.5rem 1rem;
+     border-radius: 9999px;
+     font-size: 0.875rem;
+     font-weight: 500;
+     transition: all 0.2s ease;
+ }
+
+ .nav-link:hover {
+     color: #ffffff;
+     background-color: rgba(255, 255, 255, 0.08);
+ }
+
+ .nav-link.active {
+     color: #38bdf8;
+     background-color: rgba(56, 189, 248, 0.12);
+     font-weight: 700;
+ }
+
+ /* Card Layout */
+ .md-card {
+     background: var(--md-sys-color-surface);
+     border-radius: 16px;
+     overflow: hidden;
+     border: 1px solid var(--md-sys-color-outline);
+     display: flex;
+     flex-direction: column;
+ }
+
+ .md-card-content {
+     padding: 1.5rem;
+     flex-grow: 1;
+ }
+
+ .chip {
+     display: inline-flex;
+     align-items: center;
+     gap: 0.25rem;
+     padding: 0.25rem 0.75rem;
+     border-radius: 8px;
+     font-size: 0.75rem;
+     font-weight: 500;
+     margin-bottom: 0.75rem;
+ }
+
+ .chip-success {
+     background-color: var(--md-sys-color-success-container);
+     color: var(--md-sys-color-success);
+ }
+
+ .chip-primary {
+     background-color: var(--md-sys-color-primary-container);
+     color: var(--md-sys-color-on-primary-container);
+ }
+
+ @media (max-width: 768px) {
+     .nav-links {
+         display: none;
+     }
+ }
